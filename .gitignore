@@ -1,0 +1,4 @@
+.env/
+data/
+reference/
+cifar_net.pt
